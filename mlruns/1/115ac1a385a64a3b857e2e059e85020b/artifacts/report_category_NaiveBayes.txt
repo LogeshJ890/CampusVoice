@@ -1,0 +1,11 @@
+                precision    recall  f1-score   support
+
+   Cleanliness       1.00      1.00      1.00        24
+    Facilities       1.00      1.00      1.00        24
+Infrastructure       1.00      1.00      1.00        24
+ Lab Equipment       1.00      1.00      1.00        24
+ Wi-Fi/Network       1.00      1.00      1.00        24
+
+      accuracy                           1.00       120
+     macro avg       1.00      1.00      1.00       120
+  weighted avg       1.00      1.00      1.00       120

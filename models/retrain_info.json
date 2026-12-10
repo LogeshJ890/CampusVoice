@@ -1,0 +1,16 @@
+{
+  "retrained_at": "2026-12-10 20:17:32",
+  "verified_used": 4,
+  "results": {
+    "category": {
+      "old_f1": 1.0,
+      "new_f1": 1.0,
+      "promoted": true
+    },
+    "priority": {
+      "old_f1": 0.9428714859437751,
+      "new_f1": 0.9428714859437751,
+      "promoted": true
+    }
+  }
+}
